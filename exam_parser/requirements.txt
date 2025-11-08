@@ -1,0 +1,6 @@
+pdfplumber
+regex
+# 可选（若处理扫描件）
+# pytesseract
+# pdf2image
+# pillow

@@ -1,0 +1,548 @@
+[
+  {
+    "number": "1",
+    "stem": "1 The admission charge to a cinema is different for adults and children. Admission for 2 adults and 3 children costs £20. Admission for 4 adults and 4 children costs £34. What does admission cost for 6 adults and 2 children? A B C D E F G The tip is heated with 30W of thermal power. In 50s, the temperature of the tip increases by 200°C. How much energy is transferred from the tip to the surroundings in this time? (specific heat capacity of copper = 400Jkg–1°C–1) A B C D 1 E F G 2",
+    "options": [
+      "£27",
+      "£29",
+      "£33",
+      "£39",
+      "£44",
+      "£48",
+      "£72 2 A soldering iron has a copper tip of mass 2.0g.",
+      "160J",
+      "500J",
+      "1340J",
+      "1500J",
+      "1660J",
+      "1840J",
+      "2500J",
+      "£72 2"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "1 The admission charge to a cinema is different for adults and children.\nAdmission for 2 adults and 3 children costs £20.\nAdmission for 4 adults and 4 children costs £34.\nWhat does admission cost for 6 adults and 2 children?\nA £27\nB £29\nC £33\nD £39\nE £44\nF £48\nG £72 2 A soldering iron has a copper tip of mass 2.0g.\nThe tip is heated with 30W of thermal power. In 50s, the temperature of the tip increases by\n200°C.\nHow much energy is transferred from the tip to the surroundings in this time?\n(specific heat capacity of copper = 400Jkg–1°C–1)\nA 160J\nB 500J\nC 1340J\nD 1500J\nE 1660J\nF 1840J\nG 2500J"
+  },
+  {
+    "number": "3",
+    "stem": "3 A fair spinner has eight equal sections. Each section has one number written on it, as shown. 3 1 1 3 3 2 1 3 The spinner is spun twice, and the two numbers scored are added. What is the probability that the sum of the two numbers is 5? A B C D E F ( )",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "3 A fair spinner has eight equal sections.\nEach section has one number written on it, as shown.\n3 1 1 3 3 2 1 3\nThe spinner is spun twice, and the two numbers scored are added.\nWhat is the probability that the sum of the two numbers is 5?\nA B C D E F ( )"
+  },
+  {
+    "number": "4",
+    "stem": "Uranium- U decays by a series of alpha and beta (β–) emissions to become the stable ( ) isotope lead-0 0Pb . How many beta (β–) particles are emitted in the decay of one uranium- nucleus to lead-0? A B C D E F 1 5 Consider the four lines with the following equations. 1 x + y = 9y = x – y = x + x + y – 9 = 0 Which two lines are perpendicular? A B C D E F",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16 5 Consider the four lines with the following equations.",
+      "1 and 2",
+      "1 and 3",
+      "1 and 4",
+      "2 and 3",
+      "2 and 4",
+      "3 and 4",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "4 Uranium-238 238U decays by a series of alpha and beta (β–) emissions to become the stable\n( ) isotope lead-206 206Pb .\nHow many beta (β–) particles are emitted in the decay of one uranium-238 nucleus to\nlead-206?\nA 6\nB 8\nC 10\nD 12\nE 14\nF 16 5 Consider the four lines with the following equations.\n1 2x + 6y = 3\n2 9y = 3x – 4\n3 2y = 6x + 3\n4 4x + 6y – 9 = 0\nWhich two lines are perpendicular?\nA 1 and 2\nB 1 and 3\nC 1 and 4\nD 2 and 3\nE 2 and 4\nF 3 and 4"
+  },
+  {
+    "number": "6",
+    "stem": "6 A dc electricity transmission system uses an undersea cable to send electricity from one country to another. On a particular day, the first country supplies electricity at a voltage of 400kV and 2000A to the transmission system. The second country receives electricity from the transmission system at 160kV and 4000A. What is the percentage efficiency of the system and how much energy is wasted every minute? energy wasted efficiency % every minute A B C D E F",
+    "options": [
+      "20 9.6 ×109",
+      "20 3.84 ×1010",
+      "20 4.8 ×1010",
+      "80 9.6 ×109",
+      "80 3.84 ×1010",
+      "80 4.8 ×1010",
+      "/J"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "6 A dc electricity transmission system uses an undersea cable to send electricity from one\ncountry to another. On a particular day, the first country supplies electricity at a voltage of\n400kV and 2000A to the transmission system. The second country receives electricity from the\ntransmission system at 160kV and 4000A.\nWhat is the percentage efficiency of the system and how much energy is wasted every minute?\nenergy wasted\nefficiency %\nevery minute /J\nA 20 9.6 ×109\nB 20 3.84 ×1010\nC 20 4.8 ×1010\nD 80 9.6 ×109\nE 80 3.84 ×1010\nF 80 4.8 ×1010"
+  },
+  {
+    "number": "7",
+    "stem": "7 Find the sum of the solutions of ⎛ x ⎞ ⎛ x ⎞ ⎜ +3⎟ − ⎜ +3⎟ −36 = 0 ⎝4 ⎠ ⎝4 ⎠ A B C D E F – G –6 H –34",
+    "options": [
+      "2",
+      "C D –4 E –13 F –22 G –26 H –34",
+      "–4",
+      "–13",
+      "–22",
+      "–26 H –34"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "7 Find the sum of the solutions of\n⎛ x ⎞ 2 ⎛ x ⎞\n2⎜ +3⎟ − ⎜ +3⎟ −36 = 0\n⎝4 ⎠ ⎝4 ⎠\nA 2\nB C D –4 E –13 F –22 G –26 H –34"
+  },
+  {
+    "number": "8",
+    "stem": "8 Two fixed horizontal metal rails are side by side and 12cm apart. The rails are connected to a dc power supply by a switch that is initially open. A freely moveable metal rod of length 20cm is placed on the rails as shown in the diagram. The diagram shows the arrangement seen from above. The angle between the rod and the rails is 90°. moveable rod + 12cm 20cm – fixed rails The whole arrangement is placed in a uniform magnetic field of magnitude 0.50T that is directed perpendicularly into the page. The moveable rod has a weight of 0.40N. The switch is now closed. As a result, there is a current of 2.4A in the circuit and the rod moves. What is the initial magnitude of the acceleration of the rod and what is its direction? (gravitational field strength = 10Nkg–1) acceleration /ms–2 direction A B C D E F G H 6.0 to the right",
+    "options": [
+      "0.36 to the left",
+      "0.36 to the right",
+      "0.60 to the left",
+      "0.60 to the right",
+      "3.6 to the left",
+      "3.6 to the right",
+      "6.0 to the left"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "8 Two fixed horizontal metal rails are side by side and 12cm apart. The rails are connected to a\ndc power supply by a switch that is initially open.\nA freely moveable metal rod of length 20cm is placed on the rails as shown in the diagram.\nThe diagram shows the arrangement seen from above.\nThe angle between the rod and the rails is 90°.\nmoveable rod\n+ 12cm 20cm –\nfixed rails\nThe whole arrangement is placed in a uniform magnetic field of magnitude 0.50T that is\ndirected perpendicularly into the page.\nThe moveable rod has a weight of 0.40N.\nThe switch is now closed. As a result, there is a current of 2.4A in the circuit and the rod\nmoves.\nWhat is the initial magnitude of the acceleration of the rod and what is its direction?\n(gravitational field strength = 10Nkg–1)\nacceleration /ms–2 direction\nA 0.36 to the left\nB 0.36 to the right\nC 0.60 to the left\nD 0.60 to the right\nE 3.6 to the left\nF 3.6 to the right\nG 6.0 to the left\nH 6.0 to the right"
+  },
+  {
+    "number": "9",
+    "stem": "9 When the expression (2x + )2 – (x – )2 is written in the form p(x + q)2 + r, where p, q and r are constants, what is the value of r? A B C D E 15 1 Two trolleys are moving towards each other along a straight horizontal track. One trolley has mass 8.kg and is travelling to the right at 4.ms−1. The other trolley has mass 2.kg and is travelling to the left at 1.ms−1. When the trolleys collide they stick together. How much kinetic energy is transferred to other forms of energy in the collision? A 2.J B C 2J D E 5J F 4J G H 65J",
+    "options": [
+      "–27",
+      "–9",
+      "0",
+      "3",
+      "15 10 Two trolleys are moving towards each other along a straight horizontal track.",
+      "2.0J",
+      "18J",
+      "20J",
+      "28J",
+      "35J",
+      "40J",
+      "45J"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "9 When the expression\n(2x + 3)2 – (x – 3)2\nis written in the form p(x + q)2 + r, where p, q and r are constants, what is the value of r?\nA –27\nB –9\nC 0\nD 3\nE 15 10 Two trolleys are moving towards each other along a straight horizontal track.\nOne trolley has mass 8.0kg and is travelling to the right at 4.0ms−1.\nThe other trolley has mass 2.0kg and is travelling to the left at 1.0ms−1.\nWhen the trolleys collide they stick together.\nHow much kinetic energy is transferred to other forms of energy in the collision?\nA 2.0J\nB 18J\nC 20J\nD 28J\nE 35J\nF 40J\nG 45J\nH 65J"
+  },
+  {
+    "number": "11",
+    "stem": "11 The number of pairs of winter boots sold on a day is inversely proportional to the cube of the outside temperature on that day, measured in °C. On a day when the outside temperature is 8°C, 50 pairs of boots are sold. The next day, when the outside temperature is x°C, the number of pairs of boots sold is 700% more than on the previous day. What is the value of x? A B C",
+    "options": [
+      "2",
+      "4",
+      "3 7 D 83 7 E 16",
+      "3 7",
+      "83 7",
+      "16"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "11 The number of pairs of winter boots sold on a day is inversely proportional to the cube of the\noutside temperature on that day, measured in °C.\nOn a day when the outside temperature is 8°C, 250 pairs of boots are sold.\nThe next day, when the outside temperature is x°C, the number of pairs of boots sold is 700%\nmore than on the previous day.\nWhat is the value of x?\nA 2\nB 4\nC 3 7 D 83 7 E 16"
+  },
+  {
+    "number": "12",
+    "stem": "12 A car of mass 800kg travels in a straight line along a horizontal road. The car accelerates non-uniformly from rest for 5.0 seconds and then moves at constant speed, as shown in the distance–time graph: distance/m 40 0 5 10 time/s What is the average resultant force acting on the car over the time for which it is accelerating? A B C D E F G",
+    "options": [
+      "320N",
+      "480N",
+      "640N",
+      "960N",
+      "1600N",
+      "3200N",
+      "4800N"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "12 A car of mass 800kg travels in a straight line along a horizontal road.\nThe car accelerates non-uniformly from rest for 5.0 seconds and then moves at constant\nspeed, as shown in the distance–time graph:\ndistance/m 40\n0 5 10 time/s\nWhat is the average resultant force acting on the car over the time for which it is accelerating?\nA 320N\nB 480N\nC 640N\nD 960N\nE 1600N\nF 3200N\nG 4800N"
+  },
+  {
+    "number": "13",
+    "stem": "13 In a sale, all prices are reduced by 25%. A customer calculates the pre-sale price of a bicycle incorrectly by increasing the marked sale price by 25%. The customer’s calculated pre-sale price is incorrect by £15. What is the correct pre-sale price of the bicycle? A B C D E An ocean wave travels in the direction P to Q. The wave has a frequency of 0.50Hz and travels at a constant speed. A wave peak passes Q at time t = 0s. The next wave peak travelling towards Q passes P at time t = 0.80s. What is the speed of the wave? A B C D E",
+    "options": [
+      "£180",
+      "£195",
+      "£210",
+      "£225",
+      "£240 14 P and Q are two fixed points on the surface of the ocean which are 6.0m apart.",
+      "2.1ms–1",
+      "3.4ms–1",
+      "5.0ms–1",
+      "7.5ms–1",
+      "20ms–1"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "13 In a sale, all prices are reduced by 25%.\nA customer calculates the pre-sale price of a bicycle incorrectly by increasing the marked sale\nprice by 25%.\nThe customer’s calculated pre-sale price is incorrect by £15.\nWhat is the correct pre-sale price of the bicycle?\nA £180\nB £195\nC £210\nD £225\nE £240 14 P and Q are two fixed points on the surface of the ocean which are 6.0m apart.\nAn ocean wave travels in the direction P to Q.\nThe wave has a frequency of 0.50Hz and travels at a constant speed.\nA wave peak passes Q at time t = 0s.\nThe next wave peak travelling towards Q passes P at time t = 0.80s.\nWhat is the speed of the wave?\nA 2.1ms–1\nB 3.4ms–1\nC 5.0ms–1\nD 7.5ms–1\nE 20ms–1"
+  },
+  {
+    "number": "15",
+    "stem": "15 Q y z 61° P x S R [diagram not to scale] In the diagram, QS is perpendicular to PR. PS = xcm PQ = ycm QR = zcm angle QRS = 61° PSR is a straight line. Which one of the following is an expression for the length z, in cm? A B C y2 + x2 cos61° D y2 − x2 cos61° y2 + x2 E F G cos61° y2 − x2 H cos61°",
+    "options": [
+      "y2 + x2 sin61°",
+      "y2 − x2 sin61°",
+      "sin61° y2 − x2",
+      "sin61° y2 + x2"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "15 Q y z 61° P x S R\n[diagram not to scale]\nIn the diagram, QS is perpendicular to PR.\nPS = xcm\nPQ = ycm\nQR = zcm angle QRS = 61°\nPSR is a straight line.\nWhich one of the following is an expression for the length z, in cm?\nA y2 + x2 sin61°\nB y2 − x2 sin61°\nC y2 + x2 cos61°\nD y2 − x2 cos61°\ny2 + x2 E sin61° y2 − x2 F sin61° y2 + x2 G cos61° y2 − x2 H cos61°"
+  },
+  {
+    "number": "16",
+    "stem": "16 A parachutist of mass 80.0kg drops from a plane travelling at 40.0ms–1, 2000m above the Earth’s surface. The parachutist hits the ground at a speed of 5.00ms–1. How much work is done by the parachutist against drag forces during the fall? (Take the Earth’s gravitational field strength to be10.0Nkg–1.) A B C D E",
+    "options": [
+      "1535000J",
+      "1624000J",
+      "1649000J",
+      "1663000J",
+      "1726000J"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "16 A parachutist of mass 80.0kg drops from a plane travelling at 40.0ms–1, 2000m above the\nEarth’s surface.\nThe parachutist hits the ground at a speed of 5.00ms–1.\nHow much work is done by the parachutist against drag forces during the fall?\n(Take the Earth’s gravitational field strength to be10.0Nkg–1.)\nA 1535000J\nB 1624000J\nC 1649000J\nD 1663000J\nE 1726000J"
+  },
+  {
+    "number": "17",
+    "stem": "17 Two vertices of a square are at (1,1) and (3,5). What is the difference between the perimeters of the largest and smallest possible squares that can be drawn with these points as two of their vertices? A ( ) B ( ) C ( ) D ( ) E ( ) F ( ) G ( ) H 4 3 5 2− 2",
+    "options": [
+      "0",
+      "4 3 2− 2",
+      "4 3 2 −1",
+      "4 5 2− 2",
+      "4 5 2 −1",
+      "4 13 2− 2",
+      "4 13 2 −1"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "17 Two vertices of a square are at (1,1) and (3,5).\nWhat is the difference between the perimeters of the largest and smallest possible squares that\ncan be drawn with these points as two of their vertices?\nA 0\n( )\nB 4 3 2− 2\n( )\nC 4 3 2 −1\n( )\nD 4 5 2− 2\n( )\nE 4 5 2 −1\n( )\nF 4 13 2− 2\n( )\nG 4 13 2 −1\n( )\nH 4 3 5 2− 2"
+  },
+  {
+    "number": "18",
+    "stem": "18 A light spring of unstretched length 0.10m has a spring constant of 20Nm–1. The spring is suspended so that it is vertical and a load of mass 0.050kg is attached to the end of the spring. The load is pulled vertically downwards until the length of the spring is 0.30m. The load is then released. What is the speed of the load at the instant that the spring returns to its unstretched length? (gravitational field strength = 10Nkg–1; assume that resistive forces are negligible) A B 4. C 6. D E F G H 30 ms–1",
+    "options": [
+      "0ms–1",
+      "4.0ms–1",
+      "6.0ms–1",
+      "12ms–1",
+      "16ms–1",
+      "6ms–1",
+      "12 ms–1"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "18 A light spring of unstretched length 0.10m has a spring constant of 20Nm–1. The spring is\nsuspended so that it is vertical and a load of mass 0.050kg is attached to the end of the spring.\nThe load is pulled vertically downwards until the length of the spring is 0.30m. The load is then\nreleased.\nWhat is the speed of the load at the instant that the spring returns to its unstretched length?\n(gravitational field strength = 10Nkg–1; assume that resistive forces are negligible)\nA 0ms–1\nB 4.0ms–1\nC 6.0ms–1\nD 12ms–1\nE 16ms–1\nF 6ms–1\nG 12 ms–1\nH 30 ms–1"
+  },
+  {
+    "number": "19",
+    "stem": "19 The quadratic equation x – px – 4 = 0, where p is a positive constant, has two solutions that differ by 6. What is the value of p? A B C 1 D E F",
+    "options": [
+      "2",
+      "4 7",
+      "12",
+      "4 11",
+      "4 34",
+      "6 30"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "19 The quadratic equation 2x2 – px – 4 = 0, where p is a positive constant, has two solutions that\ndiffer by 6.\nWhat is the value of p?\nA 2\nB 4 7\nC 12\nD 4 11\nE 4 34\nF 6 30"
+  },
+  {
+    "number": "20",
+    "stem": "20 A rocket travelling in space is burning its fuel at a constant rate. By expelling the burnt fuel through a nozzle, the engine is applying a constant force to the rocket. What is happening to the magnitude of the acceleration of the rocket? A B C D E F G PART B Advanced Mathematics and Advanced Physics NOTE: questions in this part that are not covered by the ESAT content specification are indicated by a cross through the question number. 21 (x – 1) and (x – 2) are both factors of x4 + ax3 + bx2 – 12x + 4 What are the values of a and b? A a = –6 and b B a = –6 and b C a = 6 and b D a = 6 and b",
+    "options": [
+      "It is increasing at an increasing rate.",
+      "It is increasing at a constant rate.",
+      "It is increasing at a decreasing rate.",
+      "It is not changing.",
+      "It is decreasing at an increasing rate.",
+      "It is decreasing at a constant rate.",
+      "It is decreasing at a decreasing rate.",
+      "= –23",
+      "= 13",
+      "= –11",
+      "= 1"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "20 A rocket travelling in space is burning its fuel at a constant rate. By expelling the burnt fuel\nthrough a nozzle, the engine is applying a constant force to the rocket.\nWhat is happening to the magnitude of the acceleration of the rocket?\nA It is increasing at an increasing rate.\nB It is increasing at a constant rate.\nC It is increasing at a decreasing rate.\nD It is not changing.\nE It is decreasing at an increasing rate.\nF It is decreasing at a constant rate.\nG It is decreasing at a decreasing rate.\nPART B Advanced Mathematics and Advanced Physics\nNOTE: questions in this part that are not covered by the ESAT\ncontent specification are indicated by a cross through the\nquestion number.\n21 (x – 1) and (x – 2) are both factors of x4 + ax3 + bx2 – 12x + 4\nWhat are the values of a and b?\nA a = –6 and b = –23\nB a = –6 and b = 13\nC a = 6 and b = –11\nD a = 6 and b = 1"
+  },
+  {
+    "number": "22",
+    "stem": "22 A block of mass m slides down a rough slope. At position 1 the velocity of the block is v . At position 2, which is a vertical distance h below position 1, the velocity of the block is v . v h v Which expression gives the work done against friction by the block as it slides from position 1 to position 2? (gravitational field strength = g; assume that air resistance is negligible) A mgh + 1m(v 2 – v 2) B mgh − 1m(v 2 – v 2) C mgh + 1m(v – v )2 D mgh − 1m(v – v )2 E 2 2 1 F 2 1 2 G 2 2 1 H 2 1 2",
+    "options": [
+      "1m(v 2 – v 2) – mgh",
+      "1m(v 2 – v 2) – mgh",
+      "1m(v – v )2 – mgh"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "22 A block of mass m slides down a rough slope.\nAt position 1 the velocity of the block is v .\nAt position 2, which is a vertical distance h below position 1, the velocity of the block is v .\nv h v\nWhich expression gives the work done against friction by the block as it slides from position 1\nto position 2?\n(gravitational field strength = g; assume that air resistance is negligible)\nA mgh +\n1m(v 2 – v 2) B mgh − 1m(v 2 – v 2) C mgh + 1m(v – v )2 D mgh − 1m(v – v )2\nE 1m(v 2 – v 2) – mgh\n2 2 1\nF 1m(v 2 – v 2) – mgh\n2 1 2\nG 1m(v – v )2 – mgh\n2 2 1\nH 1m(v – v )2 – mgh\n2 1 2"
+  },
+  {
+    "number": "23",
+    "stem": "3 What is the area of the region enclosed between the curve y = 1x, the line y = –x, and the lines x = 1 and A",
+    "options": [
+      "B 2 C 4 D 6 E F",
+      "x = 3?",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": "F",
+    "solution": null,
+    "raw": "23 What is the area of the region enclosed between the curve y = 1x2, the line y = –x, and the\nlines x = 1 and x = 3?\nA B 2 C 4 D 6 E F"
+  },
+  {
+    "number": "24",
+    "stem": "24 The braking system of a car includes two cylinders containing an incompressible oil, linked by a flexible tube that also contains oil. There is a freely moving piston in each cylinder. One piston is labelled X, and the other is labelled Y in the diagram. oil piston X piston Y flexible tube When the driver presses on the brake pedal, a force is exerted on piston X. The pressure produced in the oil by this force is transmitted through the oil so that it causes a force to act on piston Y. This presses the brakes against the moving parts. The diameter of piston X is 4.0cm. The diameter of piston Y is 12.0cm. The driver exerts a force of 36.0N on piston X and it moves a distance of 5.4cm to the right. What is the resultant force on piston Y and how far does it move along the cylinder? force on piston Y /N distance moved by piston Y /cm A B C D E F G H 324 48.6",
+    "options": [
+      "4.0 0.60",
+      "4.0 48.6",
+      "12.0 1.80",
+      "12.0 16.2",
+      "108 1.80",
+      "108 16.2",
+      "324 0.60"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "24 The braking system of a car includes two cylinders containing an incompressible oil, linked by a\nflexible tube that also contains oil. There is a freely moving piston in each cylinder. One piston\nis labelled X, and the other is labelled Y in the diagram.\noil piston X piston Y\nflexible tube\nWhen the driver presses on the brake pedal, a force is exerted on piston X. The pressure\nproduced in the oil by this force is transmitted through the oil so that it causes a force to act on\npiston Y. This presses the brakes against the moving parts.\nThe diameter of piston X is 4.0cm. The diameter of piston Y is 12.0cm.\nThe driver exerts a force of 36.0N on piston X and it moves a distance of 5.4cm to the right.\nWhat is the resultant force on piston Y and how far does it move along the cylinder?\nforce on piston Y /N distance moved by piston Y /cm\nA 4.0 0.60\nB 4.0 48.6\nC 12.0 1.80\nD 12.0 16.2\nE 108 1.80\nF 108 16.2\nG 324 0.60\nH 324 48.6"
+  },
+  {
+    "number": "25",
+    "stem": "25 A line with non-zero gradient m is reflected in the line y = x What is the gradient of the reflected line? A m B C m D – m",
+    "options": [
+      "–m"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "25 A line with non-zero gradient m is reflected in the line y = x\nWhat is the gradient of the reflected line?\nA m\nB –m\nC m D – m"
+  },
+  {
+    "number": "26",
+    "stem": "26 The graph shows how the displacement due to a wave in air varies with time. displacement 0 1 2 3 4 5 6 7 8 9 time /10–3s The speed of the wave in air is 300ms–1. The wave now travels into water. wavespeedinair = 0.2 wavespeedinwater What is the wavelength of the wave in water? A m B m C m D m E m F m G m H 6m",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "26 The graph shows how the displacement due to a wave in air varies with time.\ndisplacement\n0 1 2 3 4 5 6 7 8 9\ntime /10–3s\nThe speed of the wave in air is 300ms–1.\nThe wave now travels into water.\nwavespeedinair\n= 0.2 wavespeedinwater\nWhat is the wavelength of the wave in water?\nA m\nB m\nC m\nD m\nE m\nF m\nG m\nH 6m"
+  },
+  {
+    "number": "27",
+    "stem": "27 The sum of the first 20 terms of an arithmetic progression is . The sum of the next 20 terms of the arithmetic progression is . What is the sum of the first 100 terms of the arithmetic progression? A B C D – E",
+    "options": [
+      "–750",
+      "–350",
+      "–50",
+      "F 50 G 350 H 750",
+      "50",
+      "350 H 750"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "27 The sum of the first 20 terms of an arithmetic progression is 50.\nThe sum of the next 20 terms of the arithmetic progression is –50.\nWhat is the sum of the first 100 terms of the arithmetic progression?\nA –750\nB –350\nC –50\nD –\nE F 50 G 350 H 750"
+  },
+  {
+    "number": "28",
+    "stem": "28 A flat rectangular coil of wire with sides of length 30cm and 20cm is freely pivoted about an axle. The axle passes through the middle of the sides of length 30cm. Part of the coil is between the poles of a U-shaped magnet as shown in the diagram. The poles are 4.0cm long. The magnetic field can be considered uniform between the poles, and zero elsewhere. The coil is connected to a power supply so that there is a current in it. flat coil of wire to circuit axle 20cm 4cm N S 30cm [diagram not to scale] The current is 0.60A and the magnetic flux density is 0.050T. There are 50 turns of wire in the coil. What is the moment about the axle, in Ncm, produced by the magnetic force acting on the coil? A B C D E F G",
+    "options": [
+      "0.018Ncm",
+      "0.036Ncm",
+      "0.045Ncm",
+      "0.90Ncm",
+      "1.8Ncm",
+      "2.25Ncm",
+      "4.5 N cm"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "28 A flat rectangular coil of wire with sides of length 30cm and 20cm is freely pivoted about an\naxle. The axle passes through the middle of the sides of length 30cm.\nPart of the coil is between the poles of a U-shaped magnet as shown in the diagram. The poles\nare 4.0cm long. The magnetic field can be considered uniform between the poles, and zero\nelsewhere.\nThe coil is connected to a power supply so that there is a current in it.\nflat coil of wire\nto circuit\naxle 20cm 4cm N S 30cm\n[diagram not to scale]\nThe current is 0.60A and the magnetic flux density is 0.050T. There are 50 turns of wire in the\ncoil.\nWhat is the moment about the axle, in Ncm, produced by the magnetic force acting on the coil?\nA 0.018Ncm\nB 0.036Ncm\nC 0.045Ncm\nD 0.90Ncm\nE 1.8Ncm\nF 2.25Ncm\nG 4.5 N cm"
+  },
+  {
+    "number": "29",
+    "stem": "9 The line L with equation y = mx + c, where m > 0 and c ≥ 0, passes through the point (,4). A line is drawn through the point (,4) perpendicular to L. The triangle enclosed between the two lines and the y-axis has area square units. What is the larger of the two possible values of m? A B C D E",
+    "options": [
+      "–0.5",
+      "0.5",
+      "1.25",
+      "2",
+      "5",
+      "point (2,4)."
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "29 The line L with equation y = mx + c, where m > 0 and c ≥ 0, passes through the point (2,4).\nA line is drawn through the point (2,4) perpendicular to L.\nThe triangle enclosed between the two lines and the y-axis has area 5 square units.\nWhat is the larger of the two possible values of m?\nA –0.5\nB 0.5\nC 1.25\nD 2\nE 5"
+  },
+  {
+    "number": "30",
+    "stem": "30 A box of mass 3.0kg is pulled a distance 5.0m directly up a smooth slope by a constant applied force of 30N acting parallel to the slope. The initial speed of the box is 3.0ms–1 and the final speed is 7.0ms–1. Its acceleration is constant. 5.0m 30N box What is the component of the weight acting down the slope? (gravitational field strength = 10Nkg–1; air resistance is negligible) A B C D E F G",
+    "options": [
+      "12N",
+      "18N",
+      "22N",
+      "28N",
+      "29N",
+      "42N",
+      "90N"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "30 A box of mass 3.0kg is pulled a distance 5.0m directly up a smooth slope by a constant\napplied force of 30N acting parallel to the slope.\nThe initial speed of the box is 3.0ms–1 and the final speed is 7.0ms–1. Its acceleration is\nconstant.\n5.0m 30N box\nWhat is the component of the weight acting down the slope?\n(gravitational field strength = 10Nkg–1; air resistance is negligible)\nA 12N\nB 18N\nC 22N\nD 28N\nE 29N\nF 42N\nG 90N"
+  },
+  {
+    "number": "31",
+    "stem": "31 P and Q are two different geometric progressions. The 3rd term of each geometric progression is 4. The 5th term of each geometric progression is 2. What is the modulus of the difference between the sums to infinity of P and Q? A B C 2 D E 2 F G 2",
+    "options": [
+      "0",
+      "8",
+      "8 2",
+      "16",
+      "16 2",
+      "32",
+      "32 2"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "31 P and Q are two different geometric progressions.\nThe 3rd term of each geometric progression is 4.\nThe 5th term of each geometric progression is 2.\nWhat is the modulus of the difference between the sums to infinity of P and Q?\nA 0\nB 8\nC 8 2\nD 16\nE 16 2\nF 32\nG 32 2"
+  },
+  {
+    "number": "32",
+    "stem": "32 Electrical power is supplied through a dc transmission line that consists of two metal wires. Each wire is 8.0km long and has a cross-sectional area of 1.0cm2. wires current The resistivity of the metal from which the wires are made is 2.5 ×10–7Ωm. Electrical power is transmitted to the transmission line at a potential difference of 24000V. At what rate is energy being wasted as heat in the wires when the power supplied to the transmission line A B C D E F G H 5.76 ×107W",
+    "options": [
+      "0.40W",
+      "0.80W",
+      "1.6W",
+      "250W",
+      "500W",
+      "1000W",
+      "1.44 ×107W",
+      "is 120kW?"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "32 Electrical power is supplied through a dc transmission line that consists of two metal wires.\nEach wire is 8.0km long and has a cross-sectional area of 1.0cm2.\nwires current\nThe resistivity of the metal from which the wires are made is 2.5 ×10–7Ωm.\nElectrical power is transmitted to the transmission line at a potential difference of 24000V.\nAt what rate is energy being wasted as heat in the wires when the power supplied to the\ntransmission line is 120kW?\nA 0.40W\nB 0.80W\nC 1.6W\nD 250W\nE 500W\nF 1000W\nG 1.44 ×107W\nH 5.76 ×107W"
+  },
+  {
+    "number": "33",
+    "stem": "33 The curve y = x3 + 3 5px2 + 3px + 13 has two distinct turning points. What are all the possible values of p? A B C D E F G H 0 ≤ p ≤ 1.2",
+    "options": [
+      "0 < p < 0.2",
+      "0 ≤ p ≤ 0.2",
+      "0 < p < 1.2",
+      "p < 0 , p > 0.2",
+      "p ≤ 0 , p ≥ 0.2",
+      "p < 0 , p > 1.2",
+      "p ≤ 0 , p ≥ 1.2"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "33 The curve\ny = x3 + 3 5px2 + 3px + 13\nhas two distinct turning points.\nWhat are all the possible values of p?\nA p < 0 , p > 0.2\nB p ≤ 0 , p ≥ 0.2\nC 0 < p < 0.2\nD 0 ≤ p ≤ 0.2\nE p < 0 , p > 1.2\nF p ≤ 0 , p ≥ 1.2\nG 0 < p < 1.2\nH 0 ≤ p ≤ 1.2"
+  },
+  {
+    "number": "34",
+    "stem": "34 A tennis ball travelling at 24.0ms–1 is hit by a racket. As a result of the impact, the ball returns back along its original path having undergone a change in velocity of 48.0ms–1. The acceleration of the ball whilst in contact with the racket is constant with magnitude 6000ms–2. What is the total distance travelled by the ball whilst in contact with the racket? A B C D E",
+    "options": [
+      "0.00cm",
+      "4.80cm",
+      "9.60cm",
+      "14.4cm",
+      "19.2cm"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "34 A tennis ball travelling at 24.0ms–1 is hit by a racket. As a result of the impact, the ball returns\nback along its original path having undergone a change in velocity of 48.0ms–1. The\nacceleration of the ball whilst in contact with the racket is constant with magnitude 6000ms–2.\nWhat is the total distance travelled by the ball whilst in contact with the racket?\nA 0.00cm\nB 4.80cm\nC 9.60cm\nD 14.4cm\nE 19.2cm"
+  },
+  {
+    "number": "35",
+    "stem": "35 Find the number of solutions of the equation 1cos3x + sin2x cosx = 13cosx in the range A B C D E F 1",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "–2π ≤ x ≤ 2π"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "35 Find the number of solutions of the equation\n14cos3x + 10sin2x cosx = 13cosx\nin the range –2π ≤ x ≤ 2π\nA 4\nB 6\nC 8\nD 10\nE 12\nF 14"
+  },
+  {
+    "number": "36",
+    "stem": "36 The diagram shows the relative positions of two identical light springs, both in equilibrium. The springs are supporting loads of mass 0.20kg and 1.0kg as shown. 4.0cm 0.20kg 1.0kg [diagram not to scale] The same two springs are now connected in parallel, supporting a 2.0kg mass as shown. 2.0kg [diagram not to scale] In this parallel arrangement, what is the total strain energy in the springs? (gravitational field strength = 10Nkg–1; assume that the springs obey Hooke’s law) A B C D E F G H 100J",
+    "options": [
+      "0.25J",
+      "0.40J",
+      "0.50J",
+      "1.0J",
+      "25J",
+      "40J",
+      "50J"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "36 The diagram shows the relative positions of two identical light springs, both in equilibrium.\nThe springs are supporting loads of mass 0.20kg and 1.0kg as shown.\n4.0cm 0.20kg 1.0kg\n[diagram not to scale]\nThe same two springs are now connected in parallel, supporting a 2.0kg mass as shown.\n2.0kg\n[diagram not to scale]\nIn this parallel arrangement, what is the total strain energy in the springs?\n(gravitational field strength = 10Nkg–1; assume that the springs obey Hooke’s law)\nA 0.25J\nB 0.40J\nC 0.50J\nD 1.0J\nE 25J\nF 40J\nG 50J\nH 100J"
+  },
+  {
+    "number": "37",
+    "stem": "37 Find the product of the real roots of the equation ( log x2 )2 +log x = 3 10 10 −3 A B C −1 D E 105 F",
+    "options": [
+      "10 2",
+      "10−1 −1",
+      "10 2 −1",
+      "10 4"
+    ],
+    "answer": "F",
+    "solution": null,
+    "raw": "37 Find the product of the real roots of the equation ( log x2 )2\n+log x = 3\n10 10 −3 A 10 2 B 10−1 −1 C 10 2 −1 D 10 4 E 105 F"
+  },
+  {
+    "number": "38",
+    "stem": "38 An object of mass 2.5kg is at rest at time A resultant force acts on the object in a constant direction. The magnitude of the resultant force acting on the object varies with time as shown by the graph. force /N 0 0.04 0.08 0.12 0.16 0.20 time /s What is the kinetic energy of the object at time A B 0.8 C 1. D E 2. F G",
+    "options": [
+      "0J",
+      "0.80J",
+      "1.0J",
+      "1.6J",
+      "2.0J",
+      "3.2J",
+      "6.4J",
+      "= 0s.",
+      "= 0.20s?"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "38 An object of mass 2.5kg is at rest at time = 0s. A resultant force acts on the object in a\nconstant direction.\nThe magnitude of the resultant force acting on the object varies with time as shown by the\ngraph.\nforce /N\n0 0.04 0.08 0.12 0.16 0.20\ntime /s\nWhat is the kinetic energy of the object at time = 0.20s?\nA 0J\nB 0.80J\nC 1.0J\nD 1.6J\nE 2.0J\nF 3.2J\nG 6.4J"
+  },
+  {
+    "number": "39",
+    "stem": "39 Find the maximum value of the gradient of the curve with equation y = – x + x – x where A B – C",
+    "options": [
+      "–4",
+      "D 2 E 4",
+      "x > 0",
+      "2",
+      "4"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "39 Find the maximum value of the gradient of the curve with equation\ny = 2 – 4x + 4x2 – x2\nwhere x > 0\nA –4\nB –\nC D 2 E 4"
+  },
+  {
+    "number": "40",
+    "stem": "40 In the following circuit, the ammeter records a current of zero. 10 120 6.0V 16V 20 R A What is the resistance of resistor R? A B 20 C 30 D 40 E 60 F 120 G 180 H 240 END OF TEST",
+    "options": [
+      "0Ω",
+      "200Ω",
+      "300Ω",
+      "400Ω",
+      "600Ω",
+      "1200Ω",
+      "1800Ω"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "40 In the following circuit, the ammeter records a current of zero.\n100Ω 1200Ω\n6.0V 16V 200Ω R A\nWhat is the resistance of resistor R?\nA 0Ω\nB 200Ω\nC 300Ω\nD 400Ω\nE 600Ω\nF 1200Ω\nG 1800Ω\nH 2400Ω\nEND OF TEST"
+  }
+]
