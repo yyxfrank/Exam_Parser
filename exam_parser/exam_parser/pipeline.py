@@ -1,3 +1,4 @@
+import re
 from .extractor import PDFTextExtractor
 from .cleaner import TextCleaner
 from .splitter import QuestionSplitter
@@ -22,6 +23,9 @@ class ExamParserPipeline:
         blocks = self.splitter.split(cleaned)
         parsed_list = []
         for b in blocks:
-            parsed = self.struct_parser.parse(b)
-            parsed_list.append(parsed)
+            if len(re.findall(r'\b\d+\s', b)) > 1:
+                parsed_questions = self.struct_parser.parse_multi(b)
+            else:
+                parsed_questions = [self.struct_parser.parse(b)]
+            parsed_list.extend(parsed_questions)
         return parsed_list

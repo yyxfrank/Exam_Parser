@@ -1,7 +1,7 @@
 [
   {
     "number": "1",
-    "stem": "1 The admission charge to a cinema is different for adults and children. Admission for 2 adults and 3 children costs £20. Admission for 4 adults and 4 children costs £34. What does admission cost for 6 adults and 2 children? A B C D E F G The tip is heated with 30W of thermal power. In 50s, the temperature of the tip increases by 200°C. How much energy is transferred from the tip to the surroundings in this time? (specific heat capacity of copper = 400Jkg–1°C–1) A B C D 1 E F G 2",
+    "stem": "1 The admission charge to a cinema is different for adults and children. Admission for 2 adults and 3 children costs £20. Admission for 4 adults and 4 children costs £34. What does admission cost for 6 adults and 2 children? A B C D E F G",
     "options": [
       "£27",
       "£29",
@@ -9,19 +9,27 @@
       "£39",
       "£44",
       "£48",
-      "£72 2 A soldering iron has a copper tip of mass 2.0g.",
+      "£72"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "1 The admission charge to a cinema is different for adults and children.\nAdmission for 2 adults and 3 children costs £20.\nAdmission for 4 adults and 4 children costs £34.\nWhat does admission cost for 6 adults and 2 children?\nA £27\nB £29\nC £33\nD £39\nE £44\nF £48\nG £72"
+  },
+  {
+    "number": "2",
+    "stem": "2 A soldering iron has a copper tip of mass 2.0g. The tip is heated with 30W of thermal power. In 50s, the temperature of the tip increases by 200°C. How much energy is transferred from the tip to the surroundings in this time? (specific heat capacity of copper = 400Jkg–1°C–1) A B C D 1 E F G 2",
+    "options": [
       "160J",
       "500J",
       "1340J",
       "1500J",
       "1660J",
       "1840J",
-      "2500J",
-      "£72 2"
+      "2500J"
     ],
     "answer": null,
     "solution": null,
-    "raw": "1 The admission charge to a cinema is different for adults and children.\nAdmission for 2 adults and 3 children costs £20.\nAdmission for 4 adults and 4 children costs £34.\nWhat does admission cost for 6 adults and 2 children?\nA £27\nB £29\nC £33\nD £39\nE £44\nF £48\nG £72 2 A soldering iron has a copper tip of mass 2.0g.\nThe tip is heated with 30W of thermal power. In 50s, the temperature of the tip increases by\n200°C.\nHow much energy is transferred from the tip to the surroundings in this time?\n(specific heat capacity of copper = 400Jkg–1°C–1)\nA 160J\nB 500J\nC 1340J\nD 1500J\nE 1660J\nF 1840J\nG 2500J"
+    "raw": "2 A soldering iron has a copper tip of mass 2.0g.\nThe tip is heated with 30W of thermal power. In 50s, the temperature of the tip increases by\n200°C.\nHow much energy is transferred from the tip to the surroundings in this time?\n(specific heat capacity of copper = 400Jkg–1°C–1)\nA 160J\nB 500J\nC 1340J\nD 1500J\nE 1660J\nF 1840J\nG 2500J"
   },
   {
     "number": "3",
@@ -33,27 +41,96 @@
   },
   {
     "number": "4",
-    "stem": "Uranium- U decays by a series of alpha and beta (β–) emissions to become the stable ( ) isotope lead-0 0Pb . How many beta (β–) particles are emitted in the decay of one uranium- nucleus to lead-0? A B C D E F 1 5 Consider the four lines with the following equations. 1 x + y = 9y = x – y = x + x + y – 9 = 0 Which two lines are perpendicular? A B C D E F",
+    "stem": "4 Uranium-238 238U decays by a series of alpha and beta (β–) emissions to become the stable ( ) isotope lead-206 206Pb . How many beta (β–) particles are emitted in the decay of one uranium-238 nucleus to lead-206? A",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "4 Uranium-238 238U decays by a series of alpha and beta (β–) emissions to become the stable\n( ) isotope lead-206 206Pb .\nHow many beta (β–) particles are emitted in the decay of one uranium-238 nucleus to\nlead-206?\nA"
+  },
+  {
+    "number": "6",
+    "stem": "6 B",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "6\nB"
+  },
+  {
+    "number": "8",
+    "stem": "8 C",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "8\nC"
+  },
+  {
+    "number": "10",
+    "stem": "10 D",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "10\nD"
+  },
+  {
+    "number": "12",
+    "stem": "12 E",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "12\nE"
+  },
+  {
+    "number": "14",
+    "stem": "14 F 1 2x + 6y = 3 2 9y = 3x – 4 3 2y = 6x + 3 4 4x + 6y – 9 = 0 Which two lines are perpendicular? A",
     "options": [
-      "6",
-      "8",
-      "10",
-      "12",
-      "14",
       "16 5 Consider the four lines with the following equations.",
-      "1 and 2",
-      "1 and 3",
-      "1 and 4",
-      "2 and 3",
+      "1 and"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "14\nF 16 5 Consider the four lines with the following equations.\n1 2x + 6y = 3\n2 9y = 3x – 4\n3 2y = 6x + 3\n4 4x + 6y – 9 = 0\nWhich two lines are perpendicular?\nA 1 and"
+  },
+  {
+    "number": "2",
+    "stem": "2 B",
+    "options": [
+      "1 and"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "2\nB 1 and"
+  },
+  {
+    "number": "3",
+    "stem": "3 C",
+    "options": [
+      "1 and"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "3\nC 1 and"
+  },
+  {
+    "number": "4",
+    "stem": "4 D",
+    "options": [
+      "2 and"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "4\nD 2 and"
+  },
+  {
+    "number": "3",
+    "stem": "3 E F",
+    "options": [
       "2 and 4",
       "3 and 4",
-      "2",
-      "3",
       "4"
     ],
     "answer": null,
     "solution": null,
-    "raw": "4 Uranium-238 238U decays by a series of alpha and beta (β–) emissions to become the stable\n( ) isotope lead-206 206Pb .\nHow many beta (β–) particles are emitted in the decay of one uranium-238 nucleus to\nlead-206?\nA 6\nB 8\nC 10\nD 12\nE 14\nF 16 5 Consider the four lines with the following equations.\n1 2x + 6y = 3\n2 9y = 3x – 4\n3 2y = 6x + 3\n4 4x + 6y – 9 = 0\nWhich two lines are perpendicular?\nA 1 and 2\nB 1 and 3\nC 1 and 4\nD 2 and 3\nE 2 and 4\nF 3 and 4"
+    "raw": "3\nE 2 and 4\nF 3 and 4"
   },
   {
     "number": "6",
@@ -73,9 +150,16 @@
   },
   {
     "number": "7",
-    "stem": "7 Find the sum of the solutions of ⎛ x ⎞ ⎛ x ⎞ ⎜ +3⎟ − ⎜ +3⎟ −36 = 0 ⎝4 ⎠ ⎝4 ⎠ A B C D E F – G –6 H –34",
+    "stem": "7 Find the sum of the solutions of ⎛ x ⎞ 2 ⎛ x ⎞ 2⎜ +3⎟ − ⎜ +3⎟ −36 = 0 ⎝4 ⎠ ⎝4 ⎠ A",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "7 Find the sum of the solutions of\n⎛ x ⎞ 2 ⎛ x ⎞\n2⎜ +3⎟ − ⎜ +3⎟ −36 = 0\n⎝4 ⎠ ⎝4 ⎠\nA"
+  },
+  {
+    "number": "2",
+    "stem": "2 B",
     "options": [
-      "2",
       "C D –4 E –13 F –22 G –26 H –34",
       "–4",
       "–13",
@@ -84,7 +168,7 @@
     ],
     "answer": null,
     "solution": null,
-    "raw": "7 Find the sum of the solutions of\n⎛ x ⎞ 2 ⎛ x ⎞\n2⎜ +3⎟ − ⎜ +3⎟ −36 = 0\n⎝4 ⎠ ⎝4 ⎠\nA 2\nB C D –4 E –13 F –22 G –26 H –34"
+    "raw": "2\nB C D –4 E –13 F –22 G –26 H –34"
   },
   {
     "number": "8",
@@ -104,12 +188,27 @@
   },
   {
     "number": "9",
-    "stem": "9 When the expression (2x + )2 – (x – )2 is written in the form p(x + q)2 + r, where p, q and r are constants, what is the value of r? A B C D E 15 1 Two trolleys are moving towards each other along a straight horizontal track. One trolley has mass 8.kg and is travelling to the right at 4.ms−1. The other trolley has mass 2.kg and is travelling to the left at 1.ms−1. When the trolleys collide they stick together. How much kinetic energy is transferred to other forms of energy in the collision? A 2.J B C 2J D E 5J F 4J G H 65J",
+    "stem": "9 When the expression (2x + 3)2 – (x – 3)2 is written in the form p(x + q)2 + r, where p, q and r are constants, what is the value of r? A B C",
     "options": [
       "–27",
-      "–9",
-      "0",
-      "3",
+      "–9"
+    ],
+    "answer": "C",
+    "solution": null,
+    "raw": "9 When the expression\n(2x + 3)2 – (x – 3)2\nis written in the form p(x + q)2 + r, where p, q and r are constants, what is the value of r?\nA –27\nB –9\nC"
+  },
+  {
+    "number": "0",
+    "stem": "0 D",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "0\nD"
+  },
+  {
+    "number": "3",
+    "stem": "3 E One trolley has mass 8.0kg and is travelling to the right at 4.0ms−1. The other trolley has mass 2.0kg and is travelling to the left at 1.0ms−1. When the trolleys collide they stick together. How much kinetic energy is transferred to other forms of energy in the collision? A B C D E F G H 65J",
+    "options": [
       "15 10 Two trolleys are moving towards each other along a straight horizontal track.",
       "2.0J",
       "18J",
@@ -121,22 +220,44 @@
     ],
     "answer": null,
     "solution": null,
-    "raw": "9 When the expression\n(2x + 3)2 – (x – 3)2\nis written in the form p(x + q)2 + r, where p, q and r are constants, what is the value of r?\nA –27\nB –9\nC 0\nD 3\nE 15 10 Two trolleys are moving towards each other along a straight horizontal track.\nOne trolley has mass 8.0kg and is travelling to the right at 4.0ms−1.\nThe other trolley has mass 2.0kg and is travelling to the left at 1.0ms−1.\nWhen the trolleys collide they stick together.\nHow much kinetic energy is transferred to other forms of energy in the collision?\nA 2.0J\nB 18J\nC 20J\nD 28J\nE 35J\nF 40J\nG 45J\nH 65J"
+    "raw": "3\nE 15 10 Two trolleys are moving towards each other along a straight horizontal track.\nOne trolley has mass 8.0kg and is travelling to the right at 4.0ms−1.\nThe other trolley has mass 2.0kg and is travelling to the left at 1.0ms−1.\nWhen the trolleys collide they stick together.\nHow much kinetic energy is transferred to other forms of energy in the collision?\nA 2.0J\nB 18J\nC 20J\nD 28J\nE 35J\nF 40J\nG 45J\nH 65J"
   },
   {
     "number": "11",
-    "stem": "11 The number of pairs of winter boots sold on a day is inversely proportional to the cube of the outside temperature on that day, measured in °C. On a day when the outside temperature is 8°C, 50 pairs of boots are sold. The next day, when the outside temperature is x°C, the number of pairs of boots sold is 700% more than on the previous day. What is the value of x? A B C",
+    "stem": "11 The number of pairs of winter boots sold on a day is inversely proportional to the cube of the outside temperature on that day, measured in °C. On a day when the outside temperature is 8°C, 250 pairs of boots are sold. The next day, when the outside temperature is x°C, the number of pairs of boots sold is 700% more than on the previous day. What is the value of x? A",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "11 The number of pairs of winter boots sold on a day is inversely proportional to the cube of the\noutside temperature on that day, measured in °C.\nOn a day when the outside temperature is 8°C, 250 pairs of boots are sold.\nThe next day, when the outside temperature is x°C, the number of pairs of boots sold is 700%\nmore than on the previous day.\nWhat is the value of x?\nA"
+  },
+  {
+    "number": "2",
+    "stem": "2 B",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "2\nB"
+  },
+  {
+    "number": "4",
+    "stem": "4 C",
     "options": [
-      "2",
-      "4",
-      "3 7 D 83 7 E 16",
-      "3 7",
+      "3"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "4\nC 3"
+  },
+  {
+    "number": "7",
+    "stem": "7 D E",
+    "options": [
       "83 7",
       "16"
     ],
     "answer": null,
     "solution": null,
-    "raw": "11 The number of pairs of winter boots sold on a day is inversely proportional to the cube of the\noutside temperature on that day, measured in °C.\nOn a day when the outside temperature is 8°C, 250 pairs of boots are sold.\nThe next day, when the outside temperature is x°C, the number of pairs of boots sold is 700%\nmore than on the previous day.\nWhat is the value of x?\nA 2\nB 4\nC 3 7 D 83 7 E 16"
+    "raw": "7 D 83 7 E 16"
   },
   {
     "number": "12",
@@ -156,13 +277,22 @@
   },
   {
     "number": "13",
-    "stem": "13 In a sale, all prices are reduced by 25%. A customer calculates the pre-sale price of a bicycle incorrectly by increasing the marked sale price by 25%. The customer’s calculated pre-sale price is incorrect by £15. What is the correct pre-sale price of the bicycle? A B C D E An ocean wave travels in the direction P to Q. The wave has a frequency of 0.50Hz and travels at a constant speed. A wave peak passes Q at time t = 0s. The next wave peak travelling towards Q passes P at time t = 0.80s. What is the speed of the wave? A B C D E",
+    "stem": "13 In a sale, all prices are reduced by 25%. A customer calculates the pre-sale price of a bicycle incorrectly by increasing the marked sale price by 25%. The customer’s calculated pre-sale price is incorrect by £15. What is the correct pre-sale price of the bicycle? A B C D E",
     "options": [
       "£180",
       "£195",
       "£210",
       "£225",
-      "£240 14 P and Q are two fixed points on the surface of the ocean which are 6.0m apart.",
+      "£240"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "13 In a sale, all prices are reduced by 25%.\nA customer calculates the pre-sale price of a bicycle incorrectly by increasing the marked sale\nprice by 25%.\nThe customer’s calculated pre-sale price is incorrect by £15.\nWhat is the correct pre-sale price of the bicycle?\nA £180\nB £195\nC £210\nD £225\nE £240"
+  },
+  {
+    "number": "14",
+    "stem": "14 P and Q are two fixed points on the surface of the ocean which are 6.0m apart. An ocean wave travels in the direction P to Q. The wave has a frequency of 0.50Hz and travels at a constant speed. A wave peak passes Q at time t = 0s. The next wave peak travelling towards Q passes P at time t = 0.80s. What is the speed of the wave? A B C D E",
+    "options": [
       "2.1ms–1",
       "3.4ms–1",
       "5.0ms–1",
@@ -171,7 +301,7 @@
     ],
     "answer": null,
     "solution": null,
-    "raw": "13 In a sale, all prices are reduced by 25%.\nA customer calculates the pre-sale price of a bicycle incorrectly by increasing the marked sale\nprice by 25%.\nThe customer’s calculated pre-sale price is incorrect by £15.\nWhat is the correct pre-sale price of the bicycle?\nA £180\nB £195\nC £210\nD £225\nE £240 14 P and Q are two fixed points on the surface of the ocean which are 6.0m apart.\nAn ocean wave travels in the direction P to Q.\nThe wave has a frequency of 0.50Hz and travels at a constant speed.\nA wave peak passes Q at time t = 0s.\nThe next wave peak travelling towards Q passes P at time t = 0.80s.\nWhat is the speed of the wave?\nA 2.1ms–1\nB 3.4ms–1\nC 5.0ms–1\nD 7.5ms–1\nE 20ms–1"
+    "raw": "14 P and Q are two fixed points on the surface of the ocean which are 6.0m apart.\nAn ocean wave travels in the direction P to Q.\nThe wave has a frequency of 0.50Hz and travels at a constant speed.\nA wave peak passes Q at time t = 0s.\nThe next wave peak travelling towards Q passes P at time t = 0.80s.\nWhat is the speed of the wave?\nA 2.1ms–1\nB 3.4ms–1\nC 5.0ms–1\nD 7.5ms–1\nE 20ms–1"
   },
   {
     "number": "15",
@@ -234,22 +364,45 @@
   },
   {
     "number": "19",
-    "stem": "19 The quadratic equation x – px – 4 = 0, where p is a positive constant, has two solutions that differ by 6. What is the value of p? A B C 1 D E F",
+    "stem": "19 The quadratic equation 2x2 – px – 4 = 0, where p is a positive constant, has two solutions that differ by 6. What is the value of p? A",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "19 The quadratic equation 2x2 – px – 4 = 0, where p is a positive constant, has two solutions that\ndiffer by 6.\nWhat is the value of p?\nA"
+  },
+  {
+    "number": "2",
+    "stem": "2 B",
     "options": [
-      "2",
-      "4 7",
-      "12",
+      "4"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "2\nB 4"
+  },
+  {
+    "number": "7",
+    "stem": "7 C",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "7\nC"
+  },
+  {
+    "number": "12",
+    "stem": "12 D E F",
+    "options": [
       "4 11",
       "4 34",
       "6 30"
     ],
     "answer": null,
     "solution": null,
-    "raw": "19 The quadratic equation 2x2 – px – 4 = 0, where p is a positive constant, has two solutions that\ndiffer by 6.\nWhat is the value of p?\nA 2\nB 4 7\nC 12\nD 4 11\nE 4 34\nF 6 30"
+    "raw": "12\nD 4 11\nE 4 34\nF 6 30"
   },
   {
     "number": "20",
-    "stem": "20 A rocket travelling in space is burning its fuel at a constant rate. By expelling the burnt fuel through a nozzle, the engine is applying a constant force to the rocket. What is happening to the magnitude of the acceleration of the rocket? A B C D E F G PART B Advanced Mathematics and Advanced Physics NOTE: questions in this part that are not covered by the ESAT content specification are indicated by a cross through the question number. 21 (x – 1) and (x – 2) are both factors of x4 + ax3 + bx2 – 12x + 4 What are the values of a and b? A a = –6 and b B a = –6 and b C a = 6 and b D a = 6 and b",
+    "stem": "20 A rocket travelling in space is burning its fuel at a constant rate. By expelling the burnt fuel through a nozzle, the engine is applying a constant force to the rocket. What is happening to the magnitude of the acceleration of the rocket? A B C D E F G PART B Advanced Mathematics and Advanced Physics NOTE: questions in this part that are not covered by the ESAT content specification are indicated by a cross through the question number. 21 (x – 1) and (x – 2) are both factors of x4 + ax3 + bx2 – 12x + 4 What are the values of a and b? A a = –6 and b = –23 B a = –6 and b =",
     "options": [
       "It is increasing at an increasing rate.",
       "It is increasing at a constant rate.",
@@ -257,15 +410,22 @@
       "It is not changing.",
       "It is decreasing at an increasing rate.",
       "It is decreasing at a constant rate.",
-      "It is decreasing at a decreasing rate.",
-      "= –23",
-      "= 13",
+      "It is decreasing at a decreasing rate."
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "20 A rocket travelling in space is burning its fuel at a constant rate. By expelling the burnt fuel\nthrough a nozzle, the engine is applying a constant force to the rocket.\nWhat is happening to the magnitude of the acceleration of the rocket?\nA It is increasing at an increasing rate.\nB It is increasing at a constant rate.\nC It is increasing at a decreasing rate.\nD It is not changing.\nE It is decreasing at an increasing rate.\nF It is decreasing at a constant rate.\nG It is decreasing at a decreasing rate.\nPART B Advanced Mathematics and Advanced Physics\nNOTE: questions in this part that are not covered by the ESAT\ncontent specification are indicated by a cross through the\nquestion number.\n21 (x – 1) and (x – 2) are both factors of x4 + ax3 + bx2 – 12x + 4\nWhat are the values of a and b?\nA a = –6 and b = –23\nB a = –6 and b ="
+  },
+  {
+    "number": "13",
+    "stem": "13 C a = 6 and b D a = 6 and b",
+    "options": [
       "= –11",
       "= 1"
     ],
     "answer": null,
     "solution": null,
-    "raw": "20 A rocket travelling in space is burning its fuel at a constant rate. By expelling the burnt fuel\nthrough a nozzle, the engine is applying a constant force to the rocket.\nWhat is happening to the magnitude of the acceleration of the rocket?\nA It is increasing at an increasing rate.\nB It is increasing at a constant rate.\nC It is increasing at a decreasing rate.\nD It is not changing.\nE It is decreasing at an increasing rate.\nF It is decreasing at a constant rate.\nG It is decreasing at a decreasing rate.\nPART B Advanced Mathematics and Advanced Physics\nNOTE: questions in this part that are not covered by the ESAT\ncontent specification are indicated by a cross through the\nquestion number.\n21 (x – 1) and (x – 2) are both factors of x4 + ax3 + bx2 – 12x + 4\nWhat are the values of a and b?\nA a = –6 and b = –23\nB a = –6 and b = 13\nC a = 6 and b = –11\nD a = 6 and b = 1"
+    "raw": "13\nC a = 6 and b = –11\nD a = 6 and b = 1"
   },
   {
     "number": "22",
@@ -281,17 +441,22 @@
   },
   {
     "number": "23",
-    "stem": "3 What is the area of the region enclosed between the curve y = 1x, the line y = –x, and the lines x = 1 and A",
+    "stem": "23 What is the area of the region enclosed between the curve y = 1x2, the line y = –x, and the lines x = 1 and x = 3? A B",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "23 What is the area of the region enclosed between the curve y = 1x2, the line y = –x, and the\nlines x = 1 and x = 3?\nA B"
+  },
+  {
+    "number": "2",
+    "stem": "2 C D E F",
     "options": [
-      "B 2 C 4 D 6 E F",
-      "x = 3?",
-      "2",
       "4",
       "6"
     ],
     "answer": "F",
     "solution": null,
-    "raw": "23 What is the area of the region enclosed between the curve y = 1x2, the line y = –x, and the\nlines x = 1 and x = 3?\nA B 2 C 4 D 6 E F"
+    "raw": "2 C 4 D 6 E F"
   },
   {
     "number": "24",
@@ -329,18 +494,25 @@
   },
   {
     "number": "27",
-    "stem": "27 The sum of the first 20 terms of an arithmetic progression is . The sum of the next 20 terms of the arithmetic progression is . What is the sum of the first 100 terms of the arithmetic progression? A B C D – E",
+    "stem": "27 The sum of the first 20 terms of an arithmetic progression is 50. The sum of the next 20 terms of the arithmetic progression is . What is the sum of the first 100 terms of the arithmetic progression? A B C D – E F",
     "options": [
       "–750",
       "–350",
-      "–50",
-      "F 50 G 350 H 750",
-      "50",
+      "–50"
+    ],
+    "answer": "F",
+    "solution": null,
+    "raw": "27 The sum of the first 20 terms of an arithmetic progression is 50.\nThe sum of the next 20 terms of the arithmetic progression is –50.\nWhat is the sum of the first 100 terms of the arithmetic progression?\nA –750\nB –350\nC –50\nD –\nE F"
+  },
+  {
+    "number": "50",
+    "stem": "50 G",
+    "options": [
       "350 H 750"
     ],
     "answer": null,
     "solution": null,
-    "raw": "27 The sum of the first 20 terms of an arithmetic progression is 50.\nThe sum of the next 20 terms of the arithmetic progression is –50.\nWhat is the sum of the first 100 terms of the arithmetic progression?\nA –750\nB –350\nC –50\nD –\nE F 50 G 350 H 750"
+    "raw": "50 G 350 H 750"
   },
   {
     "number": "28",
@@ -360,18 +532,25 @@
   },
   {
     "number": "29",
-    "stem": "9 The line L with equation y = mx + c, where m > 0 and c ≥ 0, passes through the point (,4). A line is drawn through the point (,4) perpendicular to L. The triangle enclosed between the two lines and the y-axis has area square units. What is the larger of the two possible values of m? A B C D E",
+    "stem": "29 The line L with equation y = mx + c, where m > 0 and c ≥ 0, passes through the point (2,4). A line is drawn through the point (2,4) perpendicular to L. The triangle enclosed between the two lines and the y-axis has area 5 square units. What is the larger of the two possible values of m? A B C D",
     "options": [
       "–0.5",
       "0.5",
-      "1.25",
-      "2",
-      "5",
-      "point (2,4)."
+      "1.25"
+    ],
+    "answer": "D",
+    "solution": null,
+    "raw": "29 The line L with equation y = mx + c, where m > 0 and c ≥ 0, passes through the point (2,4).\nA line is drawn through the point (2,4) perpendicular to L.\nThe triangle enclosed between the two lines and the y-axis has area 5 square units.\nWhat is the larger of the two possible values of m?\nA –0.5\nB 0.5\nC 1.25\nD"
+  },
+  {
+    "number": "2",
+    "stem": "2 E",
+    "options": [
+      "5"
     ],
     "answer": null,
     "solution": null,
-    "raw": "29 The line L with equation y = mx + c, where m > 0 and c ≥ 0, passes through the point (2,4).\nA line is drawn through the point (2,4) perpendicular to L.\nThe triangle enclosed between the two lines and the y-axis has area 5 square units.\nWhat is the larger of the two possible values of m?\nA –0.5\nB 0.5\nC 1.25\nD 2\nE 5"
+    "raw": "2\nE 5"
   },
   {
     "number": "30",
@@ -391,19 +570,49 @@
   },
   {
     "number": "31",
-    "stem": "31 P and Q are two different geometric progressions. The 3rd term of each geometric progression is 4. The 5th term of each geometric progression is 2. What is the modulus of the difference between the sums to infinity of P and Q? A B C 2 D E 2 F G 2",
+    "stem": "31 P and Q are two different geometric progressions. The 3rd term of each geometric progression is 4. The 5th term of each geometric progression is 2. What is the modulus of the difference between the sums to infinity of P and Q? A",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "31 P and Q are two different geometric progressions.\nThe 3rd term of each geometric progression is 4.\nThe 5th term of each geometric progression is 2.\nWhat is the modulus of the difference between the sums to infinity of P and Q?\nA"
+  },
+  {
+    "number": "0",
+    "stem": "0 B",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "0\nB"
+  },
+  {
+    "number": "8",
+    "stem": "C",
     "options": [
-      "0",
-      "8",
-      "8 2",
-      "16",
+      "8"
+    ],
+    "answer": null,
+    "solution": null,
+    "raw": "8\nC 8"
+  },
+  {
+    "number": "2",
+    "stem": "2 D",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "2\nD"
+  },
+  {
+    "number": "16",
+    "stem": "16 E F G 2",
+    "options": [
       "16 2",
       "32",
       "32 2"
     ],
     "answer": null,
     "solution": null,
-    "raw": "31 P and Q are two different geometric progressions.\nThe 3rd term of each geometric progression is 4.\nThe 5th term of each geometric progression is 2.\nWhat is the modulus of the difference between the sums to infinity of P and Q?\nA 0\nB 8\nC 8 2\nD 16\nE 16 2\nF 32\nG 32 2"
+    "raw": "16\nE 16 2\nF 32\nG 32 2"
   },
   {
     "number": "32",
@@ -454,19 +663,39 @@
   },
   {
     "number": "35",
-    "stem": "35 Find the number of solutions of the equation 1cos3x + sin2x cosx = 13cosx in the range A B C D E F 1",
+    "stem": "35 Find the number of solutions of the equation 14cos3x + 10sin2x cosx = 13cosx in the range –2π ≤ x ≤ 2π A",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "35 Find the number of solutions of the equation\n14cos3x + 10sin2x cosx = 13cosx\nin the range –2π ≤ x ≤ 2π\nA"
+  },
+  {
+    "number": "4",
+    "stem": "4 B",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "4\nB"
+  },
+  {
+    "number": "6",
+    "stem": "6 C",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "6\nC"
+  },
+  {
+    "number": "8",
+    "stem": "8 D E F",
     "options": [
-      "4",
-      "6",
-      "8",
       "10",
       "12",
-      "14",
-      "–2π ≤ x ≤ 2π"
+      "14"
     ],
     "answer": null,
     "solution": null,
-    "raw": "35 Find the number of solutions of the equation\n14cos3x + 10sin2x cosx = 13cosx\nin the range –2π ≤ x ≤ 2π\nA 4\nB 6\nC 8\nD 10\nE 12\nF 14"
+    "raw": "8\nD 10\nE 12\nF 14"
   },
   {
     "number": "36",
@@ -486,16 +715,23 @@
   },
   {
     "number": "37",
-    "stem": "37 Find the product of the real roots of the equation ( log x2 )2 +log x = 3 10 10 −3 A B C −1 D E 105 F",
+    "stem": "37 Find the product of the real roots of the equation ( log x2 )2 +log x = 3 10 10 −3 A 10",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "37 Find the product of the real roots of the equation ( log x2 )2\n+log x = 3\n10 10 −3 A 10"
+  },
+  {
+    "number": "2",
+    "stem": "2 B C D E 105 F",
     "options": [
-      "10 2",
       "10−1 −1",
       "10 2 −1",
       "10 4"
     ],
     "answer": "F",
     "solution": null,
-    "raw": "37 Find the product of the real roots of the equation ( log x2 )2\n+log x = 3\n10 10 −3 A 10 2 B 10−1 −1 C 10 2 −1 D 10 4 E 105 F"
+    "raw": "2 B 10−1 −1 C 10 2 −1 D 10 4 E 105 F"
   },
   {
     "number": "38",
@@ -517,17 +753,31 @@
   },
   {
     "number": "39",
-    "stem": "39 Find the maximum value of the gradient of the curve with equation y = – x + x – x where A B – C",
+    "stem": "39 Find the maximum value of the gradient of the curve with equation y = 2 – 4x + 4x2 – x2 where x >",
+    "options": [],
+    "answer": null,
+    "solution": null,
+    "raw": "39 Find the maximum value of the gradient of the curve with equation\ny = 2 – 4x + 4x2 – x2\nwhere x >"
+  },
+  {
+    "number": "0",
+    "stem": "0 A B – C D",
     "options": [
-      "–4",
-      "D 2 E 4",
-      "x > 0",
-      "2",
+      "–4"
+    ],
+    "answer": "D",
+    "solution": null,
+    "raw": "0\nA –4\nB –\nC D"
+  },
+  {
+    "number": "2",
+    "stem": "2 E",
+    "options": [
       "4"
     ],
     "answer": null,
     "solution": null,
-    "raw": "39 Find the maximum value of the gradient of the curve with equation\ny = 2 – 4x + 4x2 – x2\nwhere x > 0\nA –4\nB –\nC D 2 E 4"
+    "raw": "2 E 4"
   },
   {
     "number": "40",
